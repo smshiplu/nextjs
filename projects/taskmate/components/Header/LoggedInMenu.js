@@ -13,7 +13,7 @@ export default function LoggedInMenu({ dropdownRef, isOpen, setIsOpen }) {
   return (
     <>
       <li>
-        <Link href="/todos" className="text-gray-800 dark:text-white block py-2 px-3 text-white bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">Todos</Link>
+        <Link href="/todos" className="text-gray-800 dark:text-white block py-2 px-3 bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0">Todos</Link>
       </li>
       <li>
         <div className="relative inline-block text-left" ref={dropdownRef}>
