@@ -1,0 +1,27 @@
+[
+  {
+    "id": "08c4ed30-554a-4f1d-9bab-ad6d48b06041",
+    "text": "Stay calm",
+    "completed": false
+  },
+  {
+    "id": "6f91d21e-f1da-4acb-81cc-ef55b9d40d50",
+    "text": "Do workout",
+    "completed": true
+  },
+  {
+    "id": "ffd12067-e7d1-4705-90ec-14ef7d20280d",
+    "text": "Do meditation",
+    "completed": true
+  },
+  {
+    "id": "d39516c3-22d4-490a-91e9-6cdce9416b69",
+    "text": "Breath consciously!",
+    "completed": false
+  },
+  {
+    "id": "b4a240db-41f3-41ed-9f5b-005ddba4927a",
+    "text": "Learn Node.Js",
+    "completed": false
+  }
+]

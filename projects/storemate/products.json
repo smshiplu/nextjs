@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "AKG K702",
+    "image": "/products/AKG-K702.jpg",
+    "price": 299.99,
+    "description": "High-end open-back headphones with exceptional sound quality and comfort for audiophiles.",
+    "quantity": 0
+  },
+  {
+    "id": 2,
+    "name": "Audio-Technica ATH-M50x",
+    "image": "/products/Audio-Technica-ATH-M50x.jpg",
+    "price": 149.99,
+    "description": "Professional studio headphones with critically acclaimed sound and exceptional build quality.",
+    "quantity": 0
+  },
+  {
+    "id": 3,
+    "name": "Beyerdynamic DT 990 Pro",
+    "image": "/products/Beyerdynamic-DT-990-Pro.jpg",
+    "price": 199.99,
+    "description": "Open-back studio headphones designed for professional monitoring and mixing.",
+    "quantity": 0
+  },
+  {
+    "id": 4,
+    "name": "Bose QuietComfort 35 II",
+    "image": "/products/Bose-QuietComfort-35-II.jpg",
+    "price": 299.99,
+    "description": "Wireless noise-cancelling headphones with premium comfort and sound quality.",
+    "quantity": 0
+  },
+  {
+    "id": 5,
+    "name": "HyperX Cloud II",
+    "image": "/products/HyperX-Cloud-II.jpg",
+    "price": 99.99,
+    "description": "Gaming headphones with virtual 7.1 surround sound and comfortable design.",
+    "quantity": 0
+  },
+  {
+    "id": 6,
+    "name": "Jabra Elite 85h",
+    "image": "/products/Jabra-Elite-85h.jpg",
+    "price": 229.99,
+    "description": "Wireless noise-cancelling headphones with adjustable active noise cancellation.",
+    "quantity": 0
+  },
+  {
+    "id": 7,
+    "name": "Razer Nari Ultimate",
+    "image": "/products/Razer-Nari-Ultimate.jpg",
+    "price": 199.99,
+    "description": "Wireless gaming headset with THX Spatial Audio and cooling gel-infused cushions.",
+    "quantity": 0
+  },
+  {
+    "id": 8,
+    "name": "Sennheiser HD 660 S",
+    "image": "/products/Sennheiser-HD-660-S.jpg",
+    "price": 499.99,
+    "description": "Open-back dynamic headphones with exceptional sound reproduction and comfort.",
+    "quantity": 0
+  },
+  {
+    "id": 9,
+    "name": "Sony WH-1000XM4",
+    "image": "/products/Sony-WH-1000XM4.jpg",
+    "price": 349.99,
+    "description": "Industry-leading noise cancelling wireless headphones with premium sound quality.",
+    "quantity": 0
+  },
+  {
+    "id": 10,
+    "name": "SteelSeries Arctis Pro Wireless",
+    "image": "/products/SteelSeries-Arctis-Pro-Wireless.jpg",
+    "price": 329.99,
+    "description": "High-fidelity wireless gaming headset with lossless audio and premium comfort.",
+    "quantity": 0
+  }
+]
